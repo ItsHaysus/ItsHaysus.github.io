@@ -1,90 +1,109 @@
+<!DOCTYPE html>
 <html>
+<!-- Latest compiled and minified CSS -->
 <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-<style>
-    body{
-        background-image: url("https://wallpaperscraft.com/image/sky_thunder_storm_tree_81858_3840x2160.jpg");
-        background-color:black;   
-    }
-    h1{
-        color: darkred;
-        font-family: monospace;
-        font-size: 26px;
-    }
-    .blackOutline{
-        border-color: #4169E1;
-    border-width: 10px;
-    border-style: outset;
-    border-radius: 70%;
-    }
-    .small-image{
-        width: 250px;
-        height: auto;
-        margin-bottom: 30px;
-        margin-top: 30px;
-        border-radius: 75%;
-    }
-    p{
-        color: whitesmoke;
-    }
-    .well{
-        background-color: #323232;
-        width: 50%;
-        margin-bottom: 50px;
-    }
-    
-    #mainMenu{
-        background-color: black;
-        width: 800px;
-        border-radius: 10%;
-    }
-    #video-tesla{
-        width: 100% !important;
-        height: auto !important;
-    }
-    .videoWrapper {
-	position: relative;
-	padding-bottom: 56.25%; /* 16:9 */
-	padding-top: 25px;
-	height: 0;
-}
-.videoWrapper iframe {
-	position: absolute;
-	top: 0;
-	left: 0;
-	width: 100%;
-	height: 100%;
-}
-</style>
-<div id="mainMenu" class="well container-fluid">
-<div>
-    <div class="row text-center">
-    <h1 class=" text-primary">
-        Nicola Tesla
-    </h1>
-    <div class="row">
-        <button class="btn btn-info"> <a class="ui-state-highlight" href="https://www.google.com/search?q=nicola+tesla&oq=nicol&aqs=chrome.1.69i57j69i59.4142j0j7&sourceid=chrome&ie=UTF-8"> More Info </a> </button>
-        <button class="btn btn-info"><a class="ui-state-highlight" href="https://en.wikipedia.org/wiki/Nikola_Tesla"> Wikipedia Page</a></button>
-        <button class="btn btn-info"><a class="ui-state-highlight" href="https://en.wikipedia.org/wiki/Nikola_Tesla#Literary_works">More Projects by Tesla</a></button>
-    </div>
-        <img class="small-image" src="https://upload.wikimedia.org/wikipedia/commons/7/79/Tesla_circa_1890.jpeg">
-    </div>
-    <div class="well text-center container-fluid">
-        <p id="paragraph1">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis purus nec sapien feugiat accumsan. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Morbi nec elit lacinia, pulvinar risus at, posuere dolor. In vulputate nibh rhoncus libero convallis, sed ultrices sapien malesuada. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Maecenas mattis, quam non sagittis cursus, velit libero molestie turpis, non varius urna massa vitae erat. Donec cursus nulla et dignissim maximus. Proin consequat ornare felis, quis accumsan neque vestibulum eu.
-        </p>
-    </div>
-    
-      <div class="well text-center container-fluid">
-          <p>
-              Quisque lobortis leo nisi, eget hendrerit augue feugiat ac. Nulla facilisi. Maecenas libero erat, dignissim eget dignissim feugiat, vehicula viverra justo. Proin in lacus vel odio bibendum imperdiet ut et lacus. Aenean feugiat malesuada felis posuere hendrerit. Vivamus justo lacus, aliquam at mauris id, pellentesque sagittis nulla. Sed sed odio elit. Proin commodo magna vitae dolor elementum scelerisque. Etiam in purus dictum lacus blandit tincidunt nec sit amet ipsum. Integer sit amet odio eros. Vivamus quis iaculis magna, non cursus urna. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Ut et metus suscipit, sollicitudin diam eget, volutpat ante. Morbi eu faucibus diam, quis venenatis velit. Nullam sed accumsan turpis. Nullam quis fringilla velit, vitae pretium orci.
-          </p>
-      </div>
-</div>    
-    <div class="well text-center container-fluid">
-        <p>This a video about Nikola Tesla vs Thomas Edison</p>
-    <div class="videoWrapper">
-<iframe width="560" height="349" src="https://www.youtube.com/embed/gJ1Mz7kGVf0" frameborder="0" allowfullscreen></iframe>    
-    </div>
-    </div>
-</div>
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.2/jquery.min.js"></script>
+<!-- Latest compiled JavaScript -->
+<script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
+    <style>
+        body{
+            background-color: black;
+            background-image: url("https://newevolutiondesigns.com/images/freebies/black-wallpaper-12.jpg");
+            background-attachment: fixed;
+        }
+        .well{
+            background-color: rgba(0,0,0, 0.70);
+        }
+        h1{
+            color: white;
+            font-family: monospace;
+            font-size: 30px;
+            margin: 15px;
+        }
+        p{
+            color: white;
+        }
+        #Title{
+            max-width: max-content;
+            background-color: rgba(0,0,0, .50);
+        }
+        #experience{
+            color: white;
+        }
+        #education{
+            color:white;
+        }
+    </style>
+    <body>
+        <div id="Title" class="well text-center container-fluid">
+        <h1>
+            Welcome to my Webpage!
+        </h1>
+            <h2 style="color:darkgray">By Jesus Sanchez</h2>
+            <div class="row">
+                <h2>
+                <button class="btn btn-facebook" style="background-color:#3b5998"> <a href="https://www.facebook.com/ItsHaysus">Facebook</a></button>
+                <button class="btn btn-twitter" style="background-color:#00aced"> <a href="https://twitter.com/ItsHaysus">Twitter</a></button>
+                <button class="btn btn-github" style="background-color: #333333"><a href="https://github.com/ItsHaysus">Github</a></button>
+                </h2>
+            </div>
+        </div>
+        <div id="body" class="well container-fluid" style="max-width:max-content">
+        <div id="Intro" >
+            <div>
+                <h4 style="color:lightgray">
+                    Introduction
+                </h4>
+                <p>
+                    Hello, my name is Jesus Sanchez and i am currently a computer science student at the University of Texas at Rio Grande Valley (Brownsville). <br>
+                    I am an aspiring programmer adept in C++, Java, and currently learning HTML and CSS. <br>
+                    Under my name you will find my social media links along with my Github repositories with some of the projects i am currently working. <br>
+                    Below you will find a little more about me and contact information. Please enjoy your stay!                   
+                </p>
+            </div>
+            </div>
+                <div id="experience">
+                <h4 style="color:lightgrey">
+                    Employment
+                </h4>
+                <p>
+                    I am currently employed by my university's IT service. I work for the IT- Business Relationships department and i was previously employed by the University of Texas at Brownsville's IT-Help Desk department<br>
+                    Some of the skills that i have learned from by job include(but are not limited to):
+                </p>
+                <ul style="list-style-type:circle">
+                    <li>Customer Support experience</li>
+                    <li>Ability to quickly identify user's problems</li>
+                    <li>Experience with customer support over the phone and in person</li>
+                    <li>Experience quickly troubleshooting simple to intermediate user errors</li>
+                    <li>Experience operating a variety of computers and enterprise printers</li>
+                    <li>Experience operating imaging software </li>
+                </ul>
+                </div>
+                <div id="education">
+                    <h4 style="color:lightgrey">
+                        Education
+                    </h4>
+                    <p>
+                        I graduated from the Gladys Porter High School under the Engineering Academy Program, and i am currently on my 3rd year of college under the Computer Science major program.<br>
+                        Ive currently taken the following courses:
+                    </p>
+                    <ul style="list-style-type:circle">
+                        <li>Java Language Programming</li>
+                        <li>Object Oriented Programming in Java Language</li>
+                        <li>Physics for Scientist and Engineers</li>
+                        <li>C++ Language Programming</li>
+                    </ul>
+                    <p>Although i have not taken an Internet Programming course yet, i am taking a self-taught course during the summer to get ahead.</p>
+                </div>
+        </div>
+        <div id="body2" class="well container-fluid" style="width:max-content">
+            <h4 style="color: lightgray">
+                Contact information
+            </h4>
+            <p>Below are a series of links for my resume and contact information, please do use them if you need to reach me</p>
+            <a href="mailto:Jesus.a.sanche01@utrgv.edu">Email Address</a><br>
+            <a href="https://onedrive.live.com/redir?resid=4D220F9FF945D273!12540&authkey=!AMr58zQ9xOlmgsA&ithint=file%2cdocx">Curriculum Vitae</a>
+        </div>
+    </body>
 </html>
