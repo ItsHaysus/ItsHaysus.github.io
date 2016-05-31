@@ -13,6 +13,7 @@
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.2/jquery.min.js"></script>
         <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
     <script>
+        
 function openCity(evt, cityName) {
     var i, tabcontent, tablinks;
     tabcontent = document.getElementsByClassName("tabcontent");
@@ -43,7 +44,7 @@ ul.tab {
 }
 
 /* Float the list items side by side */
-ul.tab li {float: center;}
+ul.tab li {float: left}
 
 /* Style the links inside the list items */
 ul.tab li a {
@@ -102,7 +103,7 @@ ul.tab li a:focus, .active {
         }
 </style>
 <body class="text-center">
-    <div id="main" class="well">
+    <div id="main">
 
     <h1>Welcome to my page!</h1>
 
@@ -112,8 +113,8 @@ ul.tab li a:focus, .active {
   <li><a href="#" class="tablinks" onclick="openCity(event, 'Experience')">Experience</a></li>
 </ul>
 
-<div id="Home" class="tabcontent">
-    <div class="row" style="width:fit-content">
+<div id="Home" class="tabcontent well">
+    <div class="row">
         <h2 class="text-center container-fluid">
                     <a href="https://www.facebook.com/ItsHaysus"><button class="btn btn-facebook">Facebook</button></a>   
                     <a href="https://twitter.com/ItsHaysus"><button class="btn btn-twitter">Twitter</button></a>
@@ -136,10 +137,7 @@ ul.tab li a:focus, .active {
         </div>
 </div>
 
-<div id="Education" class="tabcontent">
-<h4 style="color:lightgrey">
-                        Education
-                    </h4>
+<div id="Education" class="tabcontent well">
                     <p>
                         I graduated from Gladys Porter High School under the Engineering Academy Program, and i am currently on my 3rd year of college under the Computer Science major program.<br>
                         Ive currently taken the following courses:
@@ -153,7 +151,7 @@ ul.tab li a:focus, .active {
                     <p>Although i have not taken an Internet Programming course yet, i am taking a self-taught course during the summer to get ahead.</p>
 </div>
 
-<div id="Experience" class="tabcontent">
+<div id="Experience" class="tabcontent well">
                 <p>
                     I am currently employed by my university's IT service. I work for the IT- Business Relationships department and i was previously employed by the University of Texas at Brownsville's IT-Help Desk department<br>
                     Some of the skills that i have learned from by job include(but are not limited to):
