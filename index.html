@@ -38,6 +38,8 @@ ul.tab {
     overflow: hidden;
     border: 1px solid #ccc;
     background-color: #f1f1f1;
+    opacity: .7;
+    width: fit-content;
 }
 
 /* Float the list items side by side */
@@ -90,6 +92,7 @@ ul.tab li a:focus, .active {
         }
          .well{
             background-color: rgba(0,0,0, 0.70);
+            
         }
                 h1{
             color: white;
@@ -99,11 +102,11 @@ ul.tab li a:focus, .active {
         }
 </style>
 <body>
-    <div id="main" class="container-fluid well">
+    <div id="main" class="container-fluid well text-center">
 
     <h1>Welcome to my page!</h1>
 
-<ul class="tab">
+<ul class="tab container-fluid text-center">
   <li><a href="#" class="tablinks" onclick="openCity(event, 'Home')">Home</a></li>
   <li><a href="#" class="tablinks" onclick="openCity(event, 'Education')">Education</a></li>
   <li><a href="#" class="tablinks" onclick="openCity(event, 'Experience')">Experience</a></li>
