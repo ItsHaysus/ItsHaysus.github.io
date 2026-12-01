@@ -1,211 +1,92 @@
-<!DOCTYPE html>
-<html>
-    <title>Welcome to my Web Page</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-    <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/bootstrap.css" type="text/css" />
-    <link rel="stylesheet" href="bootstrap-social.css" type="text/css">
-    <link rel="stylesheet" href="bootstrap-social.css" type="text/css" />
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jesús builds browser extensions, offline web apps, and games. Explore SendToRPI Torrent, Boo-baba!, and Lotería.">
+  <meta name="theme-color" content="#111512">
+  <title>Jesús · Projects &amp; Skills</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="bar">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="wordmark" href="./">Jesús<span>.</span></a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="https://github.com/ItsHaysus">GitHub</a>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div>
+        <p class="eyebrow">Independent projects</p>
+        <h1 id="hero-heading">Hi, I’m Jesús<span>.</span></h1>
+        <p class="lede">I build browser tools and games, from a Raspberry Pi extension to installable web apps that work offline.</p>
+        <a class="button primary" href="#projects">Explore projects</a>
+      </div>
+      <div class="hero-side">
+        <p class="eyebrow">About me</p>
+        <p>I’m a hobby developer who enjoys getting the whole experience working, from a browser’s right-click menu to touch controls, audio, and mobile releases.</p>
+        <a href="https://github.com/ItsHaysus">Find me on GitHub</a>
+      </div>
+    </section>
 
-
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.2/jquery.min.js"></script>
-    <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-    <script>
-        function openCity(evt, cityName) {
-            var i, tabcontent, tablinks;
-            tabcontent = document.getElementsByClassName("tabcontent");
-            for (i = 0; i < tabcontent.length; i++) {
-                tabcontent[i].style.display = "none";
-            }
-            tablinks = document.getElementsByClassName("tablinks");
-            for (i = 0; i < tabcontent.length; i++) {
-                tablinks[i].className = tablinks[i].className.replace(" active", "");
-            }
-            document.getElementById(cityName).style.display = "block";
-            evt.currentTarget.className += " active";
-        }
-    </script>
-
-    <style>
-        body {
-            font-family: "Lato", sans-serif;
-        }
-
-        ul.tab {
-            list-style-type: none;
-            margin: 0;
-            padding: 0;
-            overflow: hidden;
-            border: 1px solid #ccc;
-            background-color: #f1f1f1;
-            opacity: .7;
-            width: fit-content;
-            text-align: center;
-        }
-        /* Float the list items side by side */
-
-        ul.tab li {
-            float: left;
-        }
-        /* Style the links inside the list items */
-
-        ul.tab li a {
-            display: inline-block;
-            color: black;
-            text-align: center;
-            padding: 14px 16px;
-            text-decoration: none;
-            transition: 0.3s;
-            font-size: 17px;
-        }
-        /* Change background color of links on hover */
-
-        ul.tab li a:hover {
-            background-color: #ddd;
-        }
-        /* Create an active/current tablink class */
-
-        ul.tab li a:focus,
-        .active {
-            background-color: #ccc;
-        }
-        /* Style the tab content */
-
-        .tabcontent {
-            display: none;
-            padding: 6px 12px;
-            -webkit-animation: fadeEffect 1s;
-            animation: fadeEffect 1s;
-        }
-
-        @-webkit-keyframes fadeEffect {
-            from {
-                opacity: 0;
-            }
-            to {
-                opacity: 1;
-            }
-        }
-
-        @keyframes fadeEffect {
-            from {
-                opacity: 0;
-            }
-            to {
-                opacity: 1;
-            }
-        }
-
-        body {
-            background-color: black;
-            background-image: url("https://newevolutiondesigns.com/images/freebies/black-wallpaper-12.jpg");
-            background-attachment: fixed;
-            background-position: center;
-            color: white;
-            text-align: center;
-        }
-
-        .well {
-            background-color: rgba(0, 0, 0, 0.70);
-        }
-
-        h1 {
-            color: white;
-            font-family: monospace;
-            font-size: 30px;
-            margin: 15px;
-        }
-    </style>
-
-    <body>
-        <div id="main">
-
-            <h1 class="well">Welcome to my page!</h1>
-
-            <ul class="tab">
-                <li><a href="#" class="tablinks" onclick="openCity(event, 'Home')">Home</a></li>
-                <li><a href="#" class="tablinks" onclick="openCity(event, 'Education')">Education</a></li>
-                <li><a href="#" class="tablinks" onclick="openCity(event, 'Experience')">Experience</a></li>
-            </ul>
-
-            <div id="Home" class="tabcontent well">
-                <div class="row">
-                    <h2 class="text-center">
-                        <a href="https://www.facebook.com/ItsHaysus"><button class="btn btn-facebook">Facebook</button></a>
-                        <a href="https://twitter.com/ItsHaysus"><button class="btn btn-twitter">Twitter</button></a>
-                        <a href="https://github.com/ItsHaysus"><button class="btn btn-github">Github</button></a>
-                    </h2>
-                </div>
-                <p>
-                    Hello, my name is Jesus Sanchez and i am currently a computer science student at the University of Texas at Rio Grande Valley (Brownsville). <br> I am an aspiring programmer adept in C++, Java, and currently learning HTML and CSS. <br> Under my
-                    name you will find my social media links along with my Github repositories with some of the projects i am currently working. <br> Below you will find a little more about me and contact information. Please enjoy your stay!
-                </p>
-                <div id="body2" class="well text-center container-fluid" style="width:fit-content">
-                    <h4 style="color: lightgray">
-                        Contact information
-                    </h4>
-                    <p>Below are a series of links for my resume and contact information, please do use them if you need to reach me</p>
-                    <a href="mailto:Jesus.a.sanchez01@utrgv.edu">Email Address</a><br>
-                    <a href="https://onedrive.live.com/redir?resid=4D220F9FF945D273!12540&authkey=!AMr58zQ9xOlmgsA&ithint=file%2cdocx">Curriculum Vitae PDF</a>
-                </div>
+    <section id="projects" aria-labelledby="project-heading">
+      <h2 id="project-heading">Selected projects</h2>
+      <div class="projects">
+        <article class="card">
+          <div class="art extension"><img src="./images/sendtorpi.png" width="88" height="88" alt=""></div>
+          <div class="card-body">
+            <p class="eyebrow">Browser extension</p>
+            <h3>SendToRPI Torrent</h3>
+            <p>Send magnet links and torrent URLs from Firefox or Safari to a Raspberry Pi receiver.</p>
+            <div class="card-links">
+              <a class="button primary" href="https://github.com/ItsHaysus/SendToRPI-Torrent#install-the-firefox-extension">Firefox install guide</a>
+              <a class="button" href="https://github.com/ItsHaysus/SendToRPI-Torrent">GitHub</a>
             </div>
-
-            <div id="Education" class="tabcontent well">
-                <p>
-                    I graduated from Gladys Porter High School under the Engineering Academy Program, and i am currently on my 3rd year of college under the Computer Science major program.<br> Ive currently taken the following courses:
-                </p>
-                <ul style="list-style-type:none">
-                    <li>Java Language Programming</li>
-                    <li>Object Oriented Programming in Java Language</li>
-                    <li>Physics for Scientist and Engineers</li>
-                    <li>C++ Language Programming</li>
-                </ul>
-                <p>Although i have not taken an Internet Programming course yet, i am taking a self-taught course during the summer to get ahead.</p>
-                <div class="well text-center container-fluid" style="width: fit-content">
-                    <p>The University of Texas – Rio Grande Valley<br> Brownsville, TX<br> Bachelor in Computer Sciences May, 2018<br> GPA: 2.8/4.0<br> Gladys Porter High School Brownsville, TX<br> Engineering May, 2013<br> GPA: 3.6/4.0<br> </p>
-                    <p><b><u>ACADEMIC HONORS, AWARDS AND RECOGNITIONS:</u></b><br>
-                        2010 Top 10% Freshmen year award LEADERSHIP <br>
-                        <br>
-                        <b><u>ROLES/ POSITIONS OF RESPONSIBILITY AND INVOLVEMENT: </u></b><br>
-                        2010-2014 Member of the Texas Student Association<br>
-                        <br>
-                        <u><b>EXTRACURRICULAR ACTIVITIES:</b></u><br>
-                        <br>
-                        2010-2014 Video Game Programming at Gladys Porter High School</p></div>
-
+          </div>
+        </article>
+        <article class="card">
+          <div class="art game"><img src="./images/boobaba.png" width="88" height="88" alt=""></div>
+          <div class="card-body">
+            <p class="eyebrow">Train-play PWA</p>
+            <h3>Boo-baba!</h3>
+            <p>Three train activities for ages 3 and up, with large touch controls, animal greetings, and offline play.</p>
+            <div class="card-links">
+              <a class="button primary" href="https://itshaysus.github.io/Boobaba/">Open PWA</a>
+              <a class="button" href="https://github.com/ItsHaysus/Boobaba">GitHub</a>
             </div>
-
-            <div id="Experience" class="tabcontent well">
-                <p>
-                    I am currently employed by my university's IT service. I work for the IT- Business Relationships department and i was previously employed by the University of Texas at Brownsville's IT-Help Desk department<br> Some of the skills that i have learned
-                    from by job include(but are not limited to):
-                </p>
-                <ul style="list-style-type:none">
-                    <li>Customer Support experience</li>
-                    <li>Ability to quickly identify user's problems</li>
-                    <li>Experience with customer support over the phone and in person</li>
-                    <li>Experience quickly troubleshooting simple to intermediate user errors</li>
-                    <li>Experience operating a variety of computers and enterprise printers</li>
-                    <li>Experience operating imaging software </li>
-                </ul>
-                <div class="well text-center container-fluid" style="width: fit-content">
-                    <p><b><u>IT Helpdesk – University of Texas at Brownsville March 13, 2015 to August 31, 2015 Responsibilities:</u></b> <br></p>
-                    <ul style="list-style-type:none">
-                        <li>
-                            Maintain lab station in order</li>
-                        <li>Respond calls with accurate and fast information</li>
-                        <li> Be able to narrow down problems for an easier solution</li>
-                        <li>Troubleshooting customers problems</li>
-                        <li>Follow guidelines</li>
-                        <li>Greet people with positive personality</li>
-                        <li> Work under pressure to meet a certain deadline</li>
-                    </ul>
-                    <p>
-                </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art loteria"><img src="./images/loteria.png" width="88" height="88" alt=""></div>
+          <div class="card-body">
+            <p class="eyebrow">Card caller · PWA and mobile app</p>
+            <h3>Lotería</h3>
+            <p>A Spanish-language caller for the traditional game, with recorded voices, high-contrast artwork, and voice pause.</p>
+            <div class="card-links">
+              <a class="button primary" href="https://itshaysus.github.io/loteria/">Open PWA</a>
+              <a class="button" href="https://github.com/ItsHaysus/loteria">GitHub</a>
+              <a class="button" href="https://github.com/ItsHaysus/loteria/releases">Mobile builds</a>
             </div>
-        </div>
-    </body>
+          </div>
+        </article>
+      </div>
+      <p class="install-note">To install either PWA on iPhone or iPad, open it in Safari and choose <strong>Share → Add to Home Screen</strong>. On Android, use Chrome’s <strong>Install app</strong> or <strong>Add to Home screen</strong> menu.</p>
+    </section>
 
+    <section id="skills" class="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">What I work with</h2>
+      <dl>
+        <div><dt>Web apps</dt><dd>JavaScript, responsive touch interfaces, service workers, and offline caching.</dd></div>
+        <div><dt>Browser extensions</dt><dd>Firefox WebExtensions, Safari extensions, and Raspberry Pi integration.</dd></div>
+        <div><dt>Mobile &amp; audio</dt><dd>Capacitor, iOS and Android builds, Web Audio, and on-device speech recognition.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer class="wrap"><a href="https://github.com/ItsHaysus">Jesús on GitHub</a></footer>
+</body>
 </html>
