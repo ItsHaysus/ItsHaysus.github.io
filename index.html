@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jesús builds browser extensions, offline web apps, and games. Explore SendToRPI Torrent, Boo-baba!, and Lotería.">
+  <meta name="description" content="Explore Jesús’s browser tools and games, with guides to hosting a Lotería round and troubleshooting SendToRPI on a Raspberry Pi.">
   <meta name="theme-color" content="#111512">
   <meta name="google-adsense-account" content="ca-pub-1882589855316653">
   <title>Jesús · Projects &amp; Skills</title>
+  <link rel="canonical" href="https://itshaysus.github.io/">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -15,6 +16,7 @@
       <a class="wordmark" href="./">Jesús<span>.</span></a>
       <div class="nav-links">
         <a href="#projects">Projects</a>
+        <a href="#guides">Guides</a>
         <a href="#skills">Skills</a>
         <a href="https://github.com/ItsHaysus">GitHub</a>
       </div>
@@ -45,7 +47,7 @@
             <h3>SendToRPI Torrent</h3>
             <p>Send magnet links and torrent URLs from Firefox or Safari to a Raspberry Pi receiver.</p>
             <div class="card-links">
-              <a class="button primary" href="https://github.com/ItsHaysus/SendToRPI-Torrent#install-the-firefox-extension">Firefox install guide</a>
+              <a class="button primary" href="./guides/sendtorpi.html">Setup and troubleshooting</a>
               <a class="button" href="https://github.com/ItsHaysus/SendToRPI-Torrent">GitHub</a>
             </div>
           </div>
@@ -70,6 +72,7 @@
             <p>A Spanish-language caller for the traditional game, with recorded voices, high-contrast artwork, and voice pause.</p>
             <div class="card-links">
               <a class="button primary" href="https://itshaysus.github.io/loteria/">Open PWA</a>
+              <a class="button" href="./guides/loteria.html" lang="es">Cómo jugar</a>
               <a class="button" href="https://github.com/ItsHaysus/loteria">GitHub</a>
               <a class="button" href="https://github.com/ItsHaysus/loteria/releases">Mobile builds</a>
             </div>
@@ -77,6 +80,21 @@
         </article>
       </div>
       <p class="install-note">To install either PWA on iPhone or iPad, open it in Safari and choose <strong>Share → Add to Home Screen</strong>. On Android, use Chrome’s <strong>Install app</strong> or <strong>Add to Home screen</strong> menu.</p>
+    </section>
+
+    <section class="skills project-notes" aria-labelledby="loteria-design-heading">
+      <h2 id="loteria-design-heading">How Lotería works at the table</h2>
+      <p>Lotería uses a single device as the caller for a table of players with printed boards. The caller keeps the current card on screen and saves the dealt cards in order. When someone calls «¡Buenas!», the host can pause and page backward through that history to check the claim.</p>
+      <p>The app caches its controls, artwork, and recorded calls while connected. That lets a host prepare the selected deck and voice at home and test them in airplane mode before bringing the device somewhere with spotty Wi-Fi. Optional local speech recognition can pause between calls on supported devices. The pause button and dealt-card history are available on every device that runs the game.</p>
+      <p><a href="./guides/loteria.html" lang="es">Cómo organizar una partida de lotería mexicana</a></p>
+    </section>
+
+    <section id="guides" class="skills" aria-labelledby="guides-heading">
+      <h2 id="guides-heading">Project guides</h2>
+      <ul class="guide-list">
+        <li><a href="./guides/loteria.html" lang="es">Cómo organizar una partida de lotería mexicana</a><p>Set up printed boards, pick a calling speed, and prepare the caller for offline play.</p></li>
+        <li><a href="./guides/sendtorpi.html">Set up and troubleshoot SendToRPI</a><p>Follow a link from the extension to qBittorrent and pinpoint where a handoff failed.</p></li>
+      </ul>
     </section>
 
     <section id="skills" class="skills" aria-labelledby="skills-heading">
@@ -88,6 +106,9 @@
       </dl>
     </section>
   </main>
-  <footer class="wrap"><a href="https://github.com/ItsHaysus">Jesús on GitHub</a></footer>
+  <footer class="wrap">
+    <a href="https://github.com/ItsHaysus">Jesús on GitHub</a>
+    <a href="./loteria/privacy.html">Lotería privacy policy</a>
+  </footer>
 </body>
 </html>

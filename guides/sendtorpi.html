@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Set up SendToRPI on a Raspberry Pi and diagnose whether a failed submission came from the browser extension, the receiver, or qBittorrent.">
+  <meta name="theme-color" content="#111512">
+  <title>Set up and troubleshoot SendToRPI · Jesús</title>
+  <link rel="canonical" href="https://itshaysus.github.io/guides/sendtorpi.html">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="bar">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="wordmark" href="../">Jesús<span>.</span></a>
+      <div class="nav-links">
+        <a href="../#guides">Guides</a>
+        <a href="https://github.com/ItsHaysus/SendToRPI-Torrent">Source</a>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap guide">
+    <article>
+      <h1>Set up and troubleshoot SendToRPI</h1>
+      <p class="lede">SendToRPI passes a magnet link or a direct <code>.torrent</code> URL from Firefox or Safari to a receiver on your Raspberry Pi. The receiver adds it to qBittorrent. Start with a manual submission so you can check that each step works.</p>
+
+      <section>
+        <h2>Set up the Pi and make a first submission</h2>
+        <ol>
+          <li>Configure <code>qbittorrent-nox</code> and enable its Web UI. Start qBittorrent before setting up the receiver. If both services run on the Pi, the receiver can use the Web UI on <code>127.0.0.1</code>.</li>
+          <li>Follow the <a href="https://github.com/ItsHaysus/SendToRPI-Torrent#install-the-receiver">receiver installation instructions</a>. Set the qBittorrent URL and credentials and give the receiver its own shared secret. Keep the receiver on your trusted LAN. The browser sends the receiver secret over HTTP.</li>
+          <li>Install the <a href="https://github.com/ItsHaysus/SendToRPI-Torrent#install-the-firefox-extension">Firefox extension</a> or <a href="https://github.com/ItsHaysus/SendToRPI-Torrent#build-and-install-the-safari-extension">build the Safari extension</a>. Use the Pi’s LAN address in the extension, the receiver’s port (8787 by default), and the same receiver secret.</li>
+          <li>Paste a legal test link, such as a <code>.torrent</code> URL for a Linux distribution, into the extension popup. Check the qBittorrent queue on the Pi. The queue confirms that the receiver completed its handoff, even if the download is still waiting for peers.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Find where a submission failed</h2>
+        <p>Run this check from the same computer as the extension. Replace <code>192.168.1.50</code> with your Pi’s LAN address and change the port if your receiver uses a different one. The request has no link or credentials, so it leaves the queue untouched.</p>
+        <pre><code>curl --noproxy '*' --connect-timeout 5 -i -X POST \
+  http://192.168.1.50:8787/api/torrents</code></pre>
+        <ul>
+          <li><strong>Connection refused or timeout.</strong> Check the Pi address and receiver port, then run <code>sudo systemctl status send-to-rpi</code> on the Pi. If the service is running, check that it listens on the LAN address and that the firewall admits the browser computer.</li>
+          <li><strong>HTTP 401 from this check.</strong> The receiver is reachable and rejected the intentionally missing secret. If a normal extension submission also gets 401, compare the shared secret in the extension with the receiver configuration. The qBittorrent password is a separate setting.</li>
+          <li><strong>HTTP 400 from a normal submission.</strong> Check that you pasted the complete magnet link or a direct URL ending in <code>.torrent</code>. A download page URL won’t satisfy the receiver’s input check.</li>
+          <li><strong>HTTP 502 from a normal submission.</strong> Check that qBittorrent’s Web UI works from the Pi and that its URL and credentials match the receiver configuration. Read recent receiver errors with <code>sudo journalctl -u send-to-rpi -n 30</code>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Enable automatic capture after the manual test</h2>
+        <p>Enable <strong>Auto capture magnet</strong> in the extension and grant access on the site where you want it to work. Reload any open page before testing. If an ordinary magnet link works but a site’s button only creates its magnet when clicked, Firefox can hand that link to SendToRPI through <strong>Settings → General → Applications → magnet</strong>. You can still use the popup in either browser.</p>
+        <p>If the Firefox extension disappears after a restart, check whether you loaded it through <code>about:debugging</code>. That mode is temporary. A permanent installation requires a signed Firefox package.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap"><a href="../#guides">More project guides</a></footer>
+</body>
+</html>
